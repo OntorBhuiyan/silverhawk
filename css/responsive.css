@@ -1,0 +1,934 @@
+/* responsive coding start */
+/* Small devices (landscape phones, 320px and up) */
+@media (min-width: 320px) and (max-width: 575px){
+    /* ======================== */
+    /* header-top section start */
+    /* ======================== */
+    /* header-phone coding start */
+    .header-phone{
+        margin: 0 16px 0 0 !important;
+    }
+    /* header-phone coding end */
+
+    /* header-email coding start */
+    .header-email{
+        margin: 0 0 0 16px !important;
+    }
+    /* header-email coding end */
+
+    /* header-content coding start */
+    /* phone-icon coding start */
+    .phone-icon i{
+        font-size: 11px;
+    }
+    /* phone-icon coding end */
+    
+    /* phone-text coding start */
+    .phone-text p{
+        font-size: 11px;
+    }
+    /* phone-text coding end */
+
+    /* email-icon coding start */
+    .email-icon i{
+        font-size: 11px;
+    }
+    /* phone-icon coding end */
+    
+    /* email-text coding start */
+    .email-text p{
+        font-size: 11px;
+    }
+    /* email-text coding end */
+    /* header-content coding end */
+    /* ====================== */
+    /* header-top section end */
+    /* ====================== */
+
+    
+    /* =========================== */
+    /* header-bottom section start */
+    /* =========================== */
+    /* main-logo coding start */
+    .main-logo img{
+        width: 100px;
+        height: 50px;
+    }
+    /* main-logo coding end */
+
+    /* navbar coding start */
+    .navbar-nav .nav-item .nav-link{
+        height: 100%;
+        padding: 10px 15px 10px;
+    }
+    /* navbar coding end */
+
+    /* navbar menubar-hover coding start */
+    .navbar-nav .nav-item .nav-link.active,
+    .navbar-nav .nav-item:hover .nav-link{
+        height: 100%;
+        padding: 10px 15px 10px;
+        border-bottom: none;
+    }
+    /* navbar menubar-hover coding end */
+    /* ========================= */
+    /* header-bottom section end */
+    /* ========================= */
+
+    /* ==================== */
+    /* banner section start */
+    /* ==================== */
+    /* carousel-caption coding start */
+    .carousel-caption{
+        width: 100%;
+    }
+    #middle{
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+    }
+    /* carousel-caption coding end */
+
+    /* middle-text coding start */
+    .middle-text h1{
+        font-size: 25px;
+    }
+    .middle-text h6{
+        font-size: 10px;
+    }
+    .middle-text p{
+        font-size: 9px;
+    }
+    .middle-text span{
+        display: none;
+    }
+    #last{
+        margin-top: 0 !important;
+    }
+    /* middle-text coding end */
+
+    /* button coding start */
+    .btn-1{
+        font-size: 6px;
+        margin-right: 5px;
+        padding: 4px 6px;
+        border: 1px solid #173a69;
+    }
+    .btn-1:hover{
+        border: 1px solid #173a69;
+    }
+    .btn-2{
+        font-size: 6px;
+        margin-right: 5px;
+        padding: 4px 6px;
+        border: 1px solid #173a69;
+    }
+    .btn-2:hover{
+        border: 1px solid #173a69;
+    }
+    /* button coding end */
+
+    /* carousel-indicators coding end */
+    .carousel-indicators [data-bs-target]{
+        width: 8px;
+        height: 8px;
+    }
+    /* carousel-indicators coding end */
+    /* ================== */
+    /* banner section end */
+    /* ================== */
+
+    /* ===================== */
+    /* service section start */
+    /* ===================== */
+    /* service-head coding start */
+    .service-head{
+        margin: 0 !important;
+    }
+    .service-head h1{
+        font-size: 20px;
+    }
+    .service-head img{
+        width: 115px;
+        margin: 5px 0 !important;
+    }
+    /* service-head coding end */
+    
+    /* main-service coding start */
+    .last-space{
+        margin-bottom: 0 !important;
+    }
+    /* main-service coding end */
+    
+    /* service-details coding start */
+    .service-details{
+        margin: 0 !important;
+    }
+    .service-details h6{
+        margin: 5px 0 10px !important;
+    }
+    /* service-details coding end */
+    /* =================== */
+    /* service section end */
+    /* =================== */
+
+        
+    /* ====================== */
+    /* about-us section start */
+    /* ====================== */
+    /* about-us-image coding start */
+    .about-us-image{
+        margin: 50px 0 0 !important;
+    }
+    /* about-us-image coding end */
+
+    /* about-us-text coding start */
+    .about-us-text{
+        height: 100%;
+    }
+    /* about-us-text coding end */
+    /* ==================== */
+    /* about-us section end */
+    /* ==================== */
+
+    /* ===================== */
+    /* gallery section start */
+    /* ===================== */
+    /* gallery-head coding start */
+    .gallery-head{
+        margin: 0 !important;
+    }
+    .gallery-head h1{
+        font-size: 20px;
+        margin: 0 !important;
+    }
+    .gallery-head img{
+        width: 75px;
+        margin: 5px 0 10px !important;
+    }
+    /* gallery-head coding end */
+    
+    /* gallery-overly coding start */
+    .gallery-overly{
+        top: 0;
+        height: 100%;
+    }
+    /* gallery-overly coding end */
+    /* =================== */
+    /* gallery section end */
+    /* =================== */
+
+    /* ===================== */
+    /* contact section start */
+    /* ===================== */
+    /* contact-text coding start */
+    .contact-text h5{
+        font-size: 15px;
+    }
+    .contact-text span{
+        font-size: 17px;
+    }
+    /* contact-text coding end */
+    /* =================== */
+    /* contact section end */
+    /* =================== */
+    
+    /* ==================== */
+    /* footer section start */
+    /* ==================== */
+    /* footer-text coding start */
+    .footer-text a{
+        font-size: 12px;
+    }
+    .footer-text h6{
+        font-size: 12px;
+    }
+    /* footer-text coding end */
+    /* ================== */
+    /* footer section end */
+    /* ================== */
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) and (max-width: 767px){
+    /* ======================== */
+    /* header-top section start */
+    /* ======================== */
+    /* header-phone coding start */
+    .header-phone{
+        margin-right: 41px !important;
+    }
+    /* header-phone coding end */
+
+    /* phone-icon coding start */
+    .phone-icon i{
+        font-size: 12px;
+    }
+    /* phone-icon coding end */
+
+    /* phone-text coding start */
+    .phone-text p {
+        font-size: 12px;
+        padding: 5px 0 0;
+    }
+    /* phone-text coding end */
+
+    /* email-icon coding start */
+    .email-icon i{
+        font-size: 14px;
+    }
+    /* email-icon coding end */
+
+    /* email-text coding start */
+    .email-text p{
+        font-size: 13px;
+        padding: 3px 0 0;
+    }
+    /* email-text coding end */
+    /* ====================== */
+    /* header-top section end */
+    /* ====================== */
+
+    /* =========================== */
+    /* header-bottom section start */
+    /* =========================== */
+    /* main-logo coding start */
+    .main-logo img{
+        width: 115px;
+        height: 50px;
+    }
+    /* main-logo coding end */
+
+    /* navbar coding start */
+    .navbar-nav .nav-item .nav-link{
+        height: 100%;
+        padding: 10px 15px 10px;
+    }
+    /* navbar coding end */
+
+    /* navbar menubar-hover coding start */
+    .navbar-nav .nav-item .nav-link.active,
+    .navbar-nav .nav-item:hover .nav-link{
+        height: 100%;
+        padding: 10px 15px 10px;
+        border-bottom: none;
+    }
+    /* navbar menubar-hover coding end */
+    /* ========================= */
+    /* header-bottom section end */
+    /* ========================= */
+
+    /* ==================== */
+    /* banner section start */
+    /* ==================== */
+    /* carousel-caption coding start */
+    .carousel-caption{
+        width: 100%;
+    }
+    #middle{
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+    }
+    /* carousel-caption coding end */
+
+    /* middle-text coding start */
+    .middle-text h1{
+        font-size: 25px;
+    }
+    .middle-text h6{
+        font-size: 10px;
+    }
+    .middle-text p{
+        font-size: 9px;
+    }
+    .middle-text span{
+        display: none;
+    }
+    #last{
+        margin-top: 0 !important;
+    }
+    /* middle-text coding end */
+
+    /* button coding start */
+    .btn-1{
+        font-size: 6px;
+        margin-right: 5px;
+        padding: 4px 6px;
+        border: 1px solid #173a69;
+    }
+    .btn-1:hover{
+        border: 1px solid #173a69;
+    }
+    .btn-2{
+        font-size: 6px;
+        margin-right: 5px;
+        padding: 4px 6px;
+        border: 1px solid #173a69;
+    }
+    .btn-2:hover{
+        border: 1px solid #173a69;
+    }
+    /* button coding end */
+
+    /* carousel-indicators coding end */
+    .carousel-indicators [data-bs-target]{
+        width: 8px;
+        height: 8px;
+    }
+    /* carousel-indicators coding end */
+    /* ================== */
+    /* banner section end */
+    /* ================== */
+
+    /* ===================== */
+    /* service section start */
+    /* ===================== */
+    /* service-head coding start */
+    .service-head{
+        margin: 0 !important;
+    }
+    .service-head h1{
+        font-size: 20px;
+    }
+    .service-head img{
+        width: 115px;
+        margin: 5px 0 !important;
+    }
+    /* service-head coding end */
+    
+    /* main-service coding start */
+    .last-space{
+        margin-bottom: 0 !important;
+    }
+    /* main-service coding end */
+    
+    /* service-details coding start */
+    .service-details{
+        margin: 0 !important;
+    }
+    .service-details h6{
+        margin: 5px 0 10px !important;
+    }
+    /* service-details coding end */
+    /* =================== */
+    /* service section end */
+    /* =================== */
+    
+    /* ====================== */
+    /* about-us section start */
+    /* ====================== */
+    /* about-us-image coding start */
+    .about-us-image{
+        margin: 50px 0 0 !important;
+    }
+    /* about-us-image coding end */
+
+    /* about-us-text coding start */
+    .about-us-text{
+        height: 100%;
+    }
+    /* about-us-text coding end */
+    /* ==================== */
+    /* about-us section end */
+    /* ==================== */
+
+    /* ===================== */
+    /* gallery section start */
+    /* ===================== */
+    /* gallery-head coding start */
+    .gallery-head{
+        margin: 0 !important;
+    }
+    .gallery-head h1{
+        font-size: 20px;
+        margin: 0 !important;
+    }
+    .gallery-head img{
+        width: 75px;
+        margin: 5px 0 10px !important;
+    }
+    /* gallery-head coding end */
+    
+    /* gallery-overly coding start */
+    .gallery-overly{
+        top: 0;
+        height: 100%;
+    }
+    /* gallery-overly coding end */
+    /* =================== */
+    /* gallery section end */
+    /* =================== */
+    
+    /* ===================== */
+    /* contact section start */
+    /* ===================== */
+    /* contact-text coding start */
+    .contact-text h5{
+        font-size: 18px;
+    }
+    .contact-text span{
+        font-size: 20px;
+    }
+    /* contact-text coding end */
+    /* =================== */
+    /* contact section end */
+    /* =================== */
+    
+    /* ==================== */
+    /* footer section start */
+    /* ==================== */
+    /* footer-text coding start */
+    .footer-text a{
+        font-size: 13px;
+    }
+    .footer-text h6{
+        font-size: 13px;
+    }
+    /* footer-text coding end */
+    /* ================== */
+    /* footer section end */
+    /* ================== */
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) and (max-width: 991px){
+    /* =========================== */
+    /* header-bottom section start */
+    /* =========================== */
+    /* main-logo coding start */
+    .main-logo img{
+        width: 130px;
+        height: 70px;
+    }
+    /* main-logo coding end */
+
+    /* navbar-nav coding start */
+    .navbar-nav .nav-item {
+        padding: 0 0 0 15px;
+    }
+    .navbar-nav .nav-item .nav-link {
+        font-size: 15px;
+        padding: 38px 10px 0;
+    }
+    .navbar-nav .nav-item .nav-link.active,
+    .navbar-nav .nav-item:hover .nav-link{
+        padding: 38px 10px 0;
+    }
+    /* navbar-nav coding end */
+    /* ========================= */
+    /* header-bottom section end */
+    /* ========================= */
+
+    /* ==================== */
+    /* banner section start */
+    /* ==================== */
+    /* carousel-caption coding start */
+    .carousel-caption{
+        width: 100%;
+    }
+    #middle{
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+    }
+    /* carousel-caption coding end */
+
+    /* middle-text coding start */
+    .middle-text h1{
+        font-size: 35px;
+    }
+    .middle-text h6{
+        font-size: 12px;
+    }
+    .middle-text p{
+        font-size: 11px;
+    }
+    .middle-text span{
+        display: none;
+    }
+    /* middle-text coding end */
+
+    /* button coding start */
+    .btn-1{
+        font-size: 8px;
+        margin-right: 5px;
+        padding: 5px 10px;
+        border: 1px solid #173a69;
+    }
+    .btn-1:hover{
+        border: 1px solid #173a69;
+    }
+    .btn-2{
+        font-size: 8px;
+        margin-right: 5px;
+        padding: 5px 10px;
+        border: 1px solid #173a69;
+    }
+    .btn-2:hover{
+        border: 1px solid #173a69;
+    }
+    /* button coding end */
+
+    /* carousel-indicators coding end */
+    .carousel-indicators [data-bs-target]{
+        width: 10px;
+        height: 10px;
+    }
+    /* carousel-indicators coding end */
+    /* ================== */
+    /* banner section end */
+    /* ================== */
+    
+    /* ===================== */
+    /* service section start */
+    /* ===================== */
+    /* service-head coding start */
+    .service-head{
+        margin: 0 !important;
+    }
+    .service-head h1{
+        font-size: 25px;
+    }
+    .service-head img{
+        width: 125px;
+        margin: 5px 0 !important;
+    }
+    /* service-head coding end */
+
+    /* main-service coding start */
+    .last-space{
+        margin-bottom: 0 !important;
+    }
+    /* main-service coding end */
+    
+    /* service-details coding start */
+    .service-details{
+        margin: 0 !important;
+    }
+    .service-details h6{
+        margin: 8px 0 12px !important;
+    }
+    /* service-details coding end */
+    /* =================== */
+    /* service section end */
+    /* =================== */
+
+    /* ====================== */
+    /* about-us section start */
+    /* ====================== */
+    /* about-us-image coding start */
+    .about-us-image{
+        margin: 50px 0 0 !important;
+    }
+    /* about-us-image coding end */
+
+    /* about-us-text coding start */
+    .about-us-text{
+        height: 100%;
+    }
+    /* about-us-text coding end */
+    /* ==================== */
+    /* about-us section end */
+    /* ==================== */
+
+    /* ===================== */
+    /* gallery section start */
+    /* ===================== */
+    /* gallery-head coding start */
+    .gallery-head{
+        margin: 0 !important;
+    }
+    .gallery-head h1{
+        font-size: 25px;
+        margin: 0 !important;
+    }
+    .gallery-head img{
+        width: 75px;
+        margin: 5px 0 10px !important;
+    }
+    /* gallery-head coding end */
+    
+    /* gallery-overly coding start */
+    .gallery-overly{
+        top: 0;
+        height: 100%;
+    }
+    .gallery-overly ul a .icn-1{
+        margin: 90px 0 0 182px;
+    }
+    .gallery-overly ul h5{
+        top: 50%;
+        left: 278px;
+    }
+    .gallery-overly ul p{
+        top: 290px !important;
+        left: 294px !important;
+    }
+    .gallery-overly ul .p-2 {
+        top: 285px !important;
+        left: 288px !important;
+    }
+    .gallery-overly ul .p-3{
+        top: 278px !important;
+        left: 263px !important;
+    }
+    .gallery-overly ul .p-4{
+        top: 270px !important;
+        left: 269px !important;
+    }
+    .gallery-overly ul .p-5{
+        top: 245px !important;
+        left: 223px !important;
+    }
+    .gallery-overly ul .p-6{
+        top: 295px !important;
+        left: 308px !important;
+    }
+    /* gallery-overly coding end */
+    /* =================== */
+    /* gallery section end */
+    /* =================== */
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) and (max-width: 1199px){
+    /* =========================== */
+    /* header-bottom section start */
+    /* =========================== */
+    /* navbar-nav coding start */
+    .navbar-nav .nav-item{
+        padding: 0 0 0 20px;
+    }
+    /* navbar-nav coding end */
+    /* ========================= */
+    /* header-bottom section end */
+    /* ========================= */
+
+    /* ==================== */
+    /* banner section start */
+    /* ==================== */
+    /* carousel-caption coding start */
+    .carousel-caption{
+        width: 100%;
+    }
+    #middle{
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+    }
+    /* carousel-caption coding end */
+
+    /* middle-text coding start */
+    .middle-text h1{
+        font-size: 38px;
+    }
+    .middle-text h6{
+        font-size: 12px;
+    }
+    .middle-text p{
+        font-size: 11px;
+    }
+    .down-space{
+        margin-bottom: 10px;
+    }
+    /* middle-text coding end */
+
+    /* button coding start */
+    .btn-1{
+        font-size: 10px;
+        padding: 5px 8px;
+        margin-right: 10px;
+    }
+    .btn-1:hover{
+        font-size: 10px;
+        padding: 5px 8px;
+        margin-right: 10px;
+    }
+    .btn-2{
+        font-size: 10px;
+        padding: 5px 8px;
+        margin-right: 10px;
+    }
+    .btn-2:hover{
+        font-size: 10px;
+        padding: 5px 8px;
+        margin-right: 10px;
+    }
+    /* button coding end */
+
+    /* carousel-indicators coding end */
+    .carousel-indicators [data-bs-target]{
+        width: 12px;
+        height: 12px;
+    }
+    /* carousel-indicators coding end */
+    /* ================== */
+    /* banner section end */
+    /* ================== */
+
+    /* ===================== */
+    /* service section start */
+    /* ===================== */
+    /* service-head coding start */
+    .service-head{
+        margin: 0 !important;
+    }
+    .service-head h1{
+        font-size: 25px;
+    }
+    .service-head img{
+        width: 125px;
+        margin: 5px 0 !important;
+    }
+    /* service-head coding end */
+
+    /* main-service coding start */
+    .last-space{
+        margin-bottom: 0 !important;
+    }
+    /* main-service coding end */
+    
+    /* service-details coding start */
+    .service-details{
+        margin: 0 !important;
+    }
+    .service-details h6{
+        margin: 8px 0 12px !important;
+    }
+    /* service-details coding end */
+    /* =================== */
+    /* service section end */
+    /* =================== */
+    
+    /* ====================== */
+    /* about-us section start */
+    /* ====================== */
+    /* about-us-text coding start */
+    .about-us-text{
+        height: 100%;
+    }
+    /* about-us-text coding end */
+
+    /* about-us coding start */
+    .about-us h1{
+        font-size: 18px;
+        margin-bottom: 5px !important;
+    }
+    .about-us img{
+        width: 70px;
+    }
+    /* about-us-text coding end */
+
+    /* about-us-details coding start */
+    .about-us-details h6{
+        font-size: 15px;
+        line-height: 1.6;
+    }
+    /* about-us-details coding end */
+    /* ==================== */
+    /* about-us section end */
+    /* ==================== */
+
+    /* ===================== */
+    /* gallery section start */
+    /* ===================== */
+    /* gallery-head coding start */
+    .gallery-head{
+        margin: 0 !important;
+    }
+    .gallery-head h1{
+        font-size: 25px;
+        margin: 0 !important;
+    }
+    .gallery-head img{
+        width: 75px;
+        margin: 5px 0 10px !important;
+    }
+    /* gallery-head coding end */
+    
+    /* gallery-overly coding start */
+    .gallery-overly{
+        top: 0;
+        height: 100%;
+    }
+    .gallery-overly ul a .icn-1{
+        margin: 90px 0 0 182px;
+    }
+    .gallery-overly ul h5{
+        top: 50%;
+        left: 278px;
+    }
+    .gallery-overly ul p{
+        top: 290px !important;
+        left: 294px !important;
+    }
+    .gallery-overly ul .p-2 {
+        top: 285px !important;
+        left: 288px !important;
+    }
+    .gallery-overly ul .p-3{
+        top: 278px !important;
+        left: 263px !important;
+    }
+    .gallery-overly ul .p-4{
+        top: 270px !important;
+        left: 269px !important;
+    }
+    .gallery-overly ul .p-5{
+        top: 245px !important;
+        left: 223px !important;
+    }
+    .gallery-overly ul .p-6{
+        top: 295px !important;
+        left: 308px !important;
+    }
+    /* gallery-overly coding end */
+    /* =================== */
+    /* gallery section end */
+    /* =================== */
+}
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) and (max-width: 1399px){
+    /* ==================== */
+    /* banner section start */
+    /* ==================== */
+    /* carousel-caption coding start */
+    .carousel-caption{
+        width: 100%;
+    }
+    #middle{
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+    }
+    .down-space{
+        margin-bottom: 15px;
+    }
+    /* carousel-caption coding end */
+    /* ================== */
+    /* banner section end */
+    /* ================== */
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px){
+    /* ==================== */
+    /* banner section start */
+    /* ==================== */
+    /* carousel-caption coding start */
+    .down-space{
+        margin-bottom: 18px;
+    }
+    /* carousel-caption coding end */
+    /* ================== */
+    /* banner section end */
+    /* ================== */
+}
+/* responsive coding end */
